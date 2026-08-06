@@ -1,6 +1,6 @@
 {
   "name": "karen-mode",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Transform any message into a Karen-style complaint. Three modes: default, passive-aggressive, and yelp review.",
   "license": "MIT",
   "author": "Brayan Montoya Osorio",
