@@ -1,0 +1,31 @@
+{
+  "name": "karen-mode",
+  "version": "1.0.0",
+  "description": "Transform any message into a Karen-style complaint. Three modes: default, passive-aggressive, and yelp review.",
+  "license": "MIT",
+  "author": "Brayan Montoya Osorio",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "karen",
+    "funny",
+    "humor",
+    "error-messages",
+    "complaint",
+    "string",
+    "formatter"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build && npm test",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}
