@@ -24,6 +24,9 @@
     "prepublishOnly": "npm run build && npm test",
     "test": "vitest run"
   },
+  "engines": {
+    "node": ">=20"
+  },
   "devDependencies": {
     "typescript": "^7.0.2",
     "vitest": "^4.1.10"
